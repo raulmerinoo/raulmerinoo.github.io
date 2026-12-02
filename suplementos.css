@@ -118,6 +118,9 @@ h3 {
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
 }
 
+.menu2.testimonio {
+    width: 230px;
+}
 
 .oferta {
     display: inline-block;
