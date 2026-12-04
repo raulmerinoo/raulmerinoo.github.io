@@ -69,6 +69,29 @@ nav a {
     font-weight: 600;
 }
 
+.migas {
+    text-align: left;
+    color: #000000;
+    font-size: 14px;
+    margin: 0 0 14px 0;
+    padding: 4px 0;
+}
+
+.migas a {
+    color: #000000;
+    padding: 0;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.migas a:hover {
+    text-decoration: underline;
+}
+
+.migas span {
+    color: #000000;
+}
+
 
 .menu1 {
     background-color: #ffffff;
